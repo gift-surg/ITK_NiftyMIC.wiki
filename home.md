@@ -1,0 +1,60 @@
+# ITK and Submodules
+In order to get ITK and its required submodules run the following commands
+
+* `git clone git@cmiclab.cs.ucl.ac.uk:mebner/ITK.git`
+* `git checkout dev`
+* `cd ITK/Modules/Remote`
+* `git clone git@cmiclab.cs.ucl.ac.uk:mebner/SmoothingRecursiveYvvGaussianFilter.git`
+
+# Compile ITK
+Go back, i.e. out of the ITK root directory, to perform an out-of-source build
+* `cd ../../../`
+* `mkdir ITK-build_dev`
+* `cd ITK-build_dev`
+
+Compile ITK and including Python wrapping by running
+* `cmake \
+  -D CMAKE_BUILD_TYPE=Release \
+  -D BUILD_TESTING=OFF \
+  -D BUILD_EXAMPLES=OFF \
+  -D BUILD_SHARED_LIBS=ON \
+  -D ITK_WRAP_PYTHON=ON \
+  -D ITK_LEGACY_SILENT=ON \
+  -D ITK_WRAP_float=ON \
+  -D ITK_WRAP_double=ON \
+  -D ITK_WRAP_signed_char=ON \
+  -D ITK_WRAP_signed_long=ON \
+  -D ITK_WRAP_signed_short=ON \
+  -D ITK_WRAP_unsigned_char=ON \
+  -D ITK_WRAP_unsigned_long=ON \
+  -D ITK_WRAP_unsigned_short=ON \
+  -D ITK_WRAP_vector_float=ON \
+  -D ITK_WRAP_vector_double=ON \
+  -D ITK_WRAP_covariant_vector_double=ON \
+  -D Module_ITKReview=ON \
+  -D Module_SmoothingRecursiveYvvGaussianFilter=ON \
+  -D Module_BridgeNumPy=ON \
+  ../ITK/`
+* `make -j8`
+
+After running those commands (which can take about 3 hours -- at least on my machine), the path file of ITK needs to be set so that Python can access it
+
+# Link files to Python
+In case you use a virtual environment, activate it first. Then, run the following command to find the path directory Python searches:
+
+* `SITEDIR=$(python -m site --user-site)`
+
+Create the folder in case it does not already exist:
+
+* `mkdir -p "$SITEDIR"`
+
+Copy the path-file to ITK:
+
+* `cp Wrapping/Generators/Python/WrapITK.pth $SITEDIR`
+
+# WrapITK in Python
+ITK should now be available in Python. Check it, by opening IPython and importing ITK, i.e.
+
+
+*  `ipython`
+* `import itk`
