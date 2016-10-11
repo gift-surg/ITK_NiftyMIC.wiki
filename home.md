@@ -59,5 +59,7 @@ ITK should now be available in Python. Check it by opening IPython and importing
 *  `ipython`
 * `import itk`
 
+After importing ITK, some warnings will pop up but they shall not worry you. I will fix that at some point. In case everything went fine without any error you are ready to go ITK now within Python.
+
 # Notes
 In case you encounter problems during compilation on Mac with an error message stating that the MD5-checksum regarding `castxml-macosx.tar.gz`does not match, let me know. I will forward you the file so that it works. (For whatever reason I have that problem since some time and could not get rid of it yet. On Linux I haven't had that issue.)
