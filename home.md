@@ -12,7 +12,7 @@ Go back, i.e. out of the ITK root directory, to perform an out-of-source build
 * `mkdir ITK-build_dev`
 * `cd ITK-build_dev`
 
-Compile ITK and including Python wrapping by running
+Compile ITK -- including Python wrapping -- by running
 * `cmake \
   -D CMAKE_BUILD_TYPE=Release \
   -D BUILD_TESTING=OFF \
