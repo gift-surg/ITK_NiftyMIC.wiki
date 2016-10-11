@@ -2,8 +2,8 @@
 In order to get ITK and its required submodules run the following commands
 
 * `git clone git@cmiclab.cs.ucl.ac.uk:mebner/ITK.git`
-* `git checkout dev`
 * `cd ITK/Modules/Remote`
+* `git checkout dev`
 * `git clone git@cmiclab.cs.ucl.ac.uk:mebner/SmoothingRecursiveYvvGaussianFilter.git`
 
 # Compile ITK
