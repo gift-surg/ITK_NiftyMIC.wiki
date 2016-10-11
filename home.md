@@ -1,4 +1,4 @@
-# ITK and Submodules
+# Clone ITK and Submodules
 In order to get ITK and its required submodules run the following commands
 
 * `git clone git@cmiclab.cs.ucl.ac.uk:mebner/ITK.git`
