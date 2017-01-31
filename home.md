@@ -13,7 +13,7 @@ Go back, i.e. out of the ITK root directory, to perform an out-of-source build
 * `cd ITK-build_dev`
 
 ## Compilation on local hardware (tested on Mac)
-Compile ITK -- including Python wrapping -- by running
+Make sure that `NumPy` is installed. Then compile ITK -- including Python wrapping -- by running
 * `cmake \
   -D CMAKE_BUILD_TYPE=Release \
   -D BUILD_TESTING=OFF \
@@ -46,11 +46,13 @@ For the compilation on the cluster I used the `cmake` version
 
 and used in addition to the settings above
 
-* `-D NUMPY_INCLUDE_DIR=/share/apps/python-2.7.11-shared/lib/python2.7/site-packages/numpy/core/include \
--D PYTHON_EXECUTABLE=/share/apps/python-2.7.11-shared/bin/python2.7 \
--D PYTHON_INCLUDE_DIR=/share/apps/python-2.7.11-shared/include/python2.7 \
--D PYTHON_LIBRARY=/share/apps/python-2.7.11-shared/lib/libpython2.7.so \
--D PY_SITE_PACKAGES_PATH=/share/apps/python-2.7.11-shared/lib/python2.7/site-packages \`
+* `-D NUMPY_INCLUDE_DIR=/home/mebner/extern/lib/python2.7/site-packages/numpy/core/include \
+    -D PYTHON_EXECUTABLE=/home/mebner/extern/bin/python2.7 \
+    -D PYTHON_INCLUDE_DIR=/home/mebner/extern/include/python2.7 \
+    -D PYTHON_LIBRARY=/home/mebner/extern/lib/libpython2.7.so \
+    -D PY_SITE_PACKAGES_PATH=/home/mebner/extern/lib/python2.7/site-packages \`
+
+whereby `python-2.7.12` was installed on the cluster as described below.
 
 # Link files to Python
 In case you use a virtual environment, activate it first. Then, run the following command to find the path directory Python searches:
