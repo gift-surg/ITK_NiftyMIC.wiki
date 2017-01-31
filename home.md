@@ -77,3 +77,27 @@ After importing ITK, some warnings will pop up but they shall not worry you. I w
 # Notes
 * In case you encounter problems during compilation on Mac with an error message stating that the MD5 hash regarding `Wrapping/Generators/CastXML/castxml-prefix/src/castxml-macosx.tar.gz`does not match the expected value, download the file from [here](https://www.dropbox.com/s/6oib0zpd1chx82e/castxml-macosx.tar.gz?dl=0) instead and replace it accordingly. For whatever reason, I have been having that problem for some time now when I compile for the first time again and could not get rid of it yet. On Linux, I haven't had that issue.
 * Similarly, when you attempt to commit to the git-repository there might be an issue associated to KWStyle. In case that happens, copy the folders [KWStyle-build](https://www.dropbox.com/sh/ojsekl7w6yqbm84/AACeM3vs1i_3pmITkvK_QIgaa?dl=0) and [KWStyle-prefix](https://www.dropbox.com/sh/uhnd58zv3igjxtn/AADPxQkSInccENbT_GtXnFbqa?dl=0) to the build folder. 
+
+
+# Additionally Useful Installations
+
+## Python on cluster
+To install Python on the cluster. E.g. run
+* `wget https://www.python.org/ftp/python/2.7.12/Python-2.7.12.tgz
+tar xf Python-2.7.12.tgz
+cd Python-2.7.12
+./configure --enable-shared --prefix=/home/mebner/extern/
+make -j8
+make install
+cd ..
+rm -rf Python-2.7.12*
+`
+
+That should have worked. But better check whether all files in the folders `bin/, lib/, include/, share/` are properly created in `/home/mebner/extern/`.
+
+In `.bashrc` add the following lines
+* `export PATH="/home/mebner/extern/bin:$PATH"
+export LD_LIBRARY_PATH="/home/mebner/extern/lib:${LD_LIBRARY_PATH}"
+export CPATH="$HOME/extern/include:${CPATH}"
+export PYTHONPATH=/home/mebner/extern/lib/python2.7/site-packages:$PYTHONPATH
+ `
