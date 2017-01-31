@@ -12,6 +12,7 @@ Go back, i.e. out of the ITK root directory, to perform an out-of-source build
 * `mkdir ITK-build_dev`
 * `cd ITK-build_dev`
 
+## Compilation on local hardware (tested on Mac)
 Compile ITK -- including Python wrapping -- by running
 * `cmake \
   -D CMAKE_BUILD_TYPE=Release \
@@ -39,6 +40,18 @@ Compile ITK -- including Python wrapping -- by running
 
 After running those commands (which can take about 3 hours -- at least on my machine), the path file of ITK needs to be set so that Python can access it
 
+## Compilation on cluster (comic)
+For the compilation on the cluster I used the `cmake` version 
+* `/share/apps/cmake-3.6.2/bin/cmake`
+
+and used in addition to the settings above
+
+* `-D NUMPY_INCLUDE_DIR=/share/apps/python-2.7.11-shared/lib/python2.7/site-packages/numpy/core/include \
+-D PYTHON_EXECUTABLE=/share/apps/python-2.7.11-shared/bin/python2.7 \
+-D PYTHON_INCLUDE_DIR=/share/apps/python-2.7.11-shared/include/python2.7 \
+-D PYTHON_LIBRARY=/share/apps/python-2.7.11-shared/lib/libpython2.7.so \
+-D PY_SITE_PACKAGES_PATH=/share/apps/python-2.7.11-shared/lib/python2.7/site-packages \`
+
 # Link files to Python
 In case you use a virtual environment, activate it first. Then, run the following command to find the path directory Python searches:
 
@@ -63,4 +76,4 @@ After importing ITK, some warnings will pop up but they shall not worry you. I w
 
 # Notes
 * In case you encounter problems during compilation on Mac with an error message stating that the MD5 hash regarding `Wrapping/Generators/CastXML/castxml-prefix/src/castxml-macosx.tar.gz`does not match the expected value, download the file from [here](https://www.dropbox.com/s/6oib0zpd1chx82e/castxml-macosx.tar.gz?dl=0) instead and replace it accordingly. For whatever reason, I have been having that problem for some time now when I compile for the first time again and could not get rid of it yet. On Linux, I haven't had that issue.
-* Similarly, when you attempt to commit to the git-repository there might be an issue associated to KWStyle. In case that happens, copy the folders [KWStyle-build](https://www.dropbox.com/sh/ojsekl7w6yqbm84/AACeM3vs1i_3pmITkvK_QIgaa?dl=0) and [KWStyle-prefix](https://www.dropbox.com/sh/uhnd58zv3igjxtn/AADPxQkSInccENbT_GtXnFbqa?dl=0) to the build folder.
+* Similarly, when you attempt to commit to the git-repository there might be an issue associated to KWStyle. In case that happens, copy the folders [KWStyle-build](https://www.dropbox.com/sh/ojsekl7w6yqbm84/AACeM3vs1i_3pmITkvK_QIgaa?dl=0) and [KWStyle-prefix](https://www.dropbox.com/sh/uhnd58zv3igjxtn/AADPxQkSInccENbT_GtXnFbqa?dl=0) to the build folder. 
