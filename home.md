@@ -5,6 +5,7 @@ In order to get ITK and its required submodules run the following commands
 * `cd ITK/Modules/Remote`
 * `git checkout dev`
 * `git clone git@cmiclab.cs.ucl.ac.uk:mebner/SmoothingRecursiveYvvGaussianFilter.git`
+* `git clone git@cmiclab.cs.ucl.ac.uk:mebner/BridgeNumPy.git`
 
 # Compile ITK
 Go back, i.e. out of the ITK root directory, to perform an out-of-source build
