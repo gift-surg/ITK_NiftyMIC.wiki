@@ -1,20 +1,17 @@
-# Clone ITK and Submodules
-In order to get ITK and its required submodules run the following commands
-
+# Clone ITK
+Clone ITK switch to `dev_4.11` branch, i.e.
 * `git clone git@cmiclab.cs.ucl.ac.uk:mebner/ITK.git`
-* `cd ITK/Modules/Remote`
-* `git checkout dev`
-* `git clone git@cmiclab.cs.ucl.ac.uk:mebner/SmoothingRecursiveYvvGaussianFilter.git`
-* `git clone git@cmiclab.cs.ucl.ac.uk:mebner/BridgeNumPy.git`
+* `cd ITK`
+* `git checkout dev_4.11`
 
 # Compile ITK
 Go back, i.e. out of the ITK root directory, to perform an out-of-source build
-* `cd ../../../`
+* `cd ..`
 * `mkdir ITK-build_dev`
 * `cd ITK-build_dev`
 
-## Compilation on local hardware (tested on Mac)
-Make sure that `NumPy` is installed. Then compile ITK -- including Python wrapping -- by running
+## Compilation on local hardware (tested on Mac and Ubuntu 14.04)
+Make sure that `NumPy` is installed (`pip install numpy --upgrade`). Then compile ITK -- including Python wrapping -- by running
 * `cmake \
   -D CMAKE_BUILD_TYPE=Release \
   -D BUILD_TESTING=OFF \
@@ -39,7 +36,7 @@ Make sure that `NumPy` is installed. Then compile ITK -- including Python wrappi
   ../ITK/`
 * `make -j8`
 
-After running those commands (which can take about 3 hours -- at least on my machine), the path file of ITK needs to be set so that Python can access it
+After running those commands (which can take about 4 hours -- at least on my machine), the path file of ITK needs to be set so that Python can access it. More information on that is provided in "Link files to Python" below.
 
 ## Compilation on cluster (comic)
 First, enter the `wise` login node via
@@ -101,14 +98,14 @@ Copy the path-file to ITK:
 ITK should now be available in Python. Check it by opening IPython and importing ITK, i.e.
 
 
-*  `ipython`
+* `ipython`
 * `import itk`
 
-After importing ITK, some warnings will pop up but they shall not worry you. I will fix that at some point. In case everything went fine without any error you are ready to go to use ITK within Python now.
+After running an ITK command, e.g. `itk.Image.D3.New()`, some ITK-specific warnings will pop up (comes with current release). Presumably, this will be fixed soon. However, this will only happen the first time and shall not worry you further. In case everything went fine without any error you are ready to go to use ITK within Python now.
 
 # Notes
 * In case you encounter problems during compilation on Mac with an error message stating that the MD5 hash regarding `Wrapping/Generators/CastXML/castxml-prefix/src/castxml-macosx.tar.gz`does not match the expected value, download the file from [here](https://www.dropbox.com/s/6oib0zpd1chx82e/castxml-macosx.tar.gz?dl=0) instead and replace it accordingly. For whatever reason, I have been having that problem for some time now when I compile for the first time again and could not get rid of it yet. On Linux, I haven't had that issue.
-* Similarly, when you attempt to commit to the git-repository there might be an issue associated to KWStyle. In case that happens, copy the folders [KWStyle-build](https://www.dropbox.com/sh/ojsekl7w6yqbm84/AACeM3vs1i_3pmITkvK_QIgaa?dl=0) and [KWStyle-prefix](https://www.dropbox.com/sh/uhnd58zv3igjxtn/AADPxQkSInccENbT_GtXnFbqa?dl=0) to the build folder. 
+* Similarly, when you attempt to commit to the git repository there might be an issue associated to KWStyle. In case that happens, copy the folders [KWStyle-build](https://www.dropbox.com/sh/ojsekl7w6yqbm84/AACeM3vs1i_3pmITkvK_QIgaa?dl=0) and [KWStyle-prefix](https://www.dropbox.com/sh/uhnd58zv3igjxtn/AADPxQkSInccENbT_GtXnFbqa?dl=0) to the build folder. 
 
 
 # Additionally Useful Installations
