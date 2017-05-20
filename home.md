@@ -38,7 +38,7 @@ Make sure that `NumPy` is installed (`pip install numpy --upgrade`). Then compil
 
 After running those commands (which can take about 4 hours -- at least on my machine), the path file of ITK needs to be set so that Python can access it. More information on that is provided in "Link files to Python" below.
 
-## Compilation on cluster (comic)
+## Compilation on UCL cluster (comic/wise)
 First, enter the `wise` login node via
 * `ssh wise`
 
