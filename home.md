@@ -1,5 +1,5 @@
 # Clone ITK
-Clone ITK switch to `dev_4.11` branch, i.e.
+Clone ITK and switch to the `dev_4.11` branch by executing
 * `git clone git@cmiclab.cs.ucl.ac.uk:mebner/ITK.git`
 * `cd ITK`
 * `git checkout dev_4.11`
