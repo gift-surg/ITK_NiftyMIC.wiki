@@ -94,7 +94,7 @@ Copy the path-file to ITK:
 
 * `cp Wrapping/Generators/Python/WrapITK.pth $SITEDIR`
 
-## WrapITK in Python
+# Usage: WrapITK in Python
 ITK should now be available in Python. Check it by opening IPython and importing ITK, i.e.
 
 
