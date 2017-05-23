@@ -1,4 +1,4 @@
-# Installation of the Extended ITK Package:
+# Installation of this Extended ITK Package:
 
 This repository contains numerous additional filters and functions to extend the standard ITK 4.11. The installation of this extended ITK package is a necessary requirement in order to use the [Volumetric MRI Reconstruction Toolkit](https://cmiclab.cs.ucl.ac.uk/mebner/VolumetricReconstruction).
 
