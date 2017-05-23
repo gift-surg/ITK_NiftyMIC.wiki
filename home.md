@@ -1,18 +1,16 @@
-This repository contains numerous additional filters and functions to extend the standard ITK 4.11. The download and installation of this version here is a necessary requirement in order to use the [Volumetric MRI Reconstruction Toolkit](https://cmiclab.cs.ucl.ac.uk/mebner/VolumetricReconstruction).
+# Installation of the Extended ITK Package:
 
-# Clone ITK
-Clone ITK and switch to the `dev_4.11` branch by executing
+This repository contains numerous additional filters and functions to extend the standard ITK 4.11. The installation of this extended ITK package is a necessary requirement in order to use the [Volumetric MRI Reconstruction Toolkit](https://cmiclab.cs.ucl.ac.uk/mebner/VolumetricReconstruction).
+
+
+In order to install ITK, clone this repository and prepare for an out-of-source build by executing
 * `git clone git@cmiclab.cs.ucl.ac.uk:mebner/ITK.git`
-* `cd ITK`
-* `git checkout dev_4.11`
-
-# Compile ITK
-Go back, i.e. out of the ITK root directory, to perform an out-of-source build
-* `cd ..`
 * `mkdir ITK-build_dev`
 * `cd ITK-build_dev`
 
-## Compilation on local hardware (tested on Mac and Ubuntu 14.04)
+Depending on your system configuration the respective variables need to be set for the compilation. Below you will find some further instructions on what to specify.
+
+## Standard Compilation (tested on local computers running Mac and Ubuntu 14.04)
 Make sure that `NumPy` is installed (`pip install numpy --upgrade`). Then compile ITK -- including Python wrapping -- by running
 * `cmake \
   -D CMAKE_BUILD_TYPE=Release \
@@ -38,7 +36,7 @@ Make sure that `NumPy` is installed (`pip install numpy --upgrade`). Then compil
   ../ITK/`
 * `make -j8`
 
-After running those commands (which can take about 4 hours -- at least on my machine), the path file of ITK needs to be set so that Python can access it. More information on that is provided in "Link files to Python" below.
+Once the compilation was successful (which can take about 4 hours -- at least on my machine), the ITK path file needs to be linked so that Python can access it. More information on that is provided in "Link files to Python" below.
 
 ## Compilation on UCL cluster (comic/wise)
 First, enter the `wise` login node via
@@ -83,7 +81,7 @@ whereby `python-2.7.12` was installed on the cluster as described below in secti
 
 It might be that the error "cc1plus: out of memory" still occurs but rerunning again with `make -j4` worked out for me. So, maybe trying `make -j2` in the first place (and bearing with slower compilation) will solve it entirely?
 
-# Link files to Python
+## Link files to Python
 In case you use a virtual environment, activate it first. Then, run the following command to find the path directory Python searches:
 
 * `SITEDIR=$(python -m site --user-site)`
@@ -96,7 +94,7 @@ Copy the path-file to ITK:
 
 * `cp Wrapping/Generators/Python/WrapITK.pth $SITEDIR`
 
-# WrapITK in Python
+## WrapITK in Python
 ITK should now be available in Python. Check it by opening IPython and importing ITK, i.e.
 
 
@@ -110,7 +108,7 @@ After running an ITK command, e.g. `itk.Image.D3.New()`, some ITK-specific warni
 * Similarly, when you attempt to commit to the git repository there might be an issue associated to KWStyle. In case that happens, copy the folders [KWStyle-build](https://www.dropbox.com/sh/ojsekl7w6yqbm84/AACeM3vs1i_3pmITkvK_QIgaa?dl=0) and [KWStyle-prefix](https://www.dropbox.com/sh/uhnd58zv3igjxtn/AADPxQkSInccENbT_GtXnFbqa?dl=0) to the build folder. 
 
 
-# Additionally Useful Installations
+# Collection of other installation instructions (for future reference)
 
 ## Python on cluster
 To install Python on the cluster. E.g. run
