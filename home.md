@@ -1,3 +1,5 @@
+This repository contains numerous additional filters and functions to extend the standard ITK 4.11. The download and installation of this version here is a necessary requirement in order to use the [Volumetric MRI Reconstruction Toolkit](https://cmiclab.cs.ucl.ac.uk/mebner/VolumetricReconstruction).
+
 # Clone ITK
 Clone ITK and switch to the `dev_4.11` branch by executing
 * `git clone git@cmiclab.cs.ucl.ac.uk:mebner/ITK.git`
