@@ -10,7 +10,7 @@ In order to install ITK, clone this repository and prepare for an out-of-source 
 
 Depending on your system configuration the respective variables need to be set for the compilation. Below you will find some further instructions on what to specify.
 
-## Standard Compilation (tested on local computers running Mac and Ubuntu 14.04)
+## Standard Compilation (tested on local computers running Mac OS X Yosemite 10.10 and Ubuntu 14.04)
 Make sure that `NumPy` is installed (`pip install numpy --upgrade`). Then compile ITK -- including Python wrapping -- by running
 * `cmake \
   -D CMAKE_BUILD_TYPE=Release \
