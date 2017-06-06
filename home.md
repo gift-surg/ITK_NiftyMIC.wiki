@@ -101,7 +101,7 @@ ITK should now be available in Python. Check it by opening IPython and importing
 * `ipython`
 * `import itk`
 
-After running an ITK command, e.g. `itk.Image.D3.New()`, some ITK-specific warnings will pop up (comes with current release). Presumably, this will be fixed soon. However, this shall not worry you further. In case everything went fine without any error you are ready to go to use ITK within Python now.
+You can check that everything was properly included by running an ITK command, e.g. `print(itk.Image.D3.New())`. In case everything went fine without any error you are ready to go to use ITK within Python now.
 
 # Notes
 * In case you encounter problems during compilation on Mac with an error message stating that the MD5 hash regarding `Wrapping/Generators/CastXML/castxml-prefix/src/castxml-macosx.tar.gz`does not match the expected value, download the file from [here](https://www.dropbox.com/s/6oib0zpd1chx82e/castxml-macosx.tar.gz?dl=0) instead and replace it accordingly. For whatever reason, I have been having that problem for some time now when I compile for the first time again and could not get rid of it yet. On Linux, I haven't had that issue.
