@@ -111,22 +111,23 @@ You can check that everything was properly included by running an ITK command, e
 # Collection of other installation instructions (for future reference)
 
 ## Python on cluster
-To install Python on the cluster. E.g. run
-* `wget https://www.python.org/ftp/python/2.7.12/Python-2.7.12.tgz
-tar xf Python-2.7.12.tgz
-cd Python-2.7.12
-./configure --enable-shared --prefix=/home/mebner/extern/
-make -j8
-make install
-cd ..
-rm -rf Python-2.7.12*
-`
-
-That should have worked. But better check whether all files in the folders `bin/, lib/, include/, share/` are properly created in `/home/mebner/extern/`.
+To install Python on the cluster the instructions on [LinuxFromScratch](http://www.linuxfromscratch.org/blfs/view/svn/general/python2.html) are followed but with `--prefix=/home/mebner/extern`. 
 
 In `.bashrc` add the following lines
 * `export PATH="/home/mebner/extern/bin:$PATH"
 export LD_LIBRARY_PATH="/home/mebner/extern/lib:${LD_LIBRARY_PATH}"
-export CPATH="$HOME/extern/include:${CPATH}"
-export PYTHONPATH=/home/mebner/extern/lib/python2.7/site-packages:$PYTHONPATH
- `
+export CPATH="/home/mebner/extern/include:${CPATH}"
+export PYTHONPATH=/home/mebner/extern/lib/python2.7/site-packages:$PYTHONPATH`
+
+Once this is done, set up a virtual environment with
+
+* `virtualenv -p /share/apps/python-2.7.11-shared/bin/python2.7 /home/mebner/development/Python_virtualenv`
+
+and add the lines 
+* `export PATH="/home/mebner/development/NiftyReg/NiftyReg-build/install/bin:$PATH"
+export LD_LIBRARY_PATH="/home/mebner/development/NiftyReg/NiftyReg-build/install/lib:${LD_LIBRARY_PATH}"
+export LD_LIBRARY_PATH="/home/mebner/extern/lib:${LD_LIBRARY_PATH}"
+export CPATH="/home/mebner/extern/include:${CPATH}"
+export VOLUMETRIC_RECONSTRUCTION_DIR="/home/mebner/development/VolumetricReconstruction/"`
+
+at the end of `/home/mebner/development/Python_virtualenv/bin/activate`
