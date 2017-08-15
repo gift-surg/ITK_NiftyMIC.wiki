@@ -1,6 +1,6 @@
 # Installation of this Extended ITK Package:
 
-This repository contains numerous additional filters and functions to extend the standard ITK 4.12. The installation of this extended ITK package is a necessary requirement in order to use the [Volumetric MRI Reconstruction Toolkit](https://cmiclab.cs.ucl.ac.uk/mebner/VolumetricReconstruction).
+This repository contains numerous additional filters and functions to extend the standard ITK 4.13. The installation of this extended ITK package is a necessary requirement in order to use the [Volumetric MRI Reconstruction Toolkit](https://cmiclab.cs.ucl.ac.uk/mebner/VolumetricReconstruction).
 
 
 In order to install ITK, clone this repository and prepare for an out-of-source build by executing
@@ -10,7 +10,7 @@ In order to install ITK, clone this repository and prepare for an out-of-source 
 
 Depending on your system configuration the respective variables need to be set for the compilation. Below you will find some further instructions on what to specify.
 
-## Standard Compilation (tested on local computers running Mac OS X Yosemite 10.10 and Ubuntu 14.04)
+## Standard Compilation (tested on local computers running Mac OS X 10.10-10.12 and Ubuntu 14.04)
 Make sure that `NumPy` is installed (`pip install numpy --upgrade`). Then compile ITK -- including Python wrapping -- by running
 * `cmake \
   -D CMAKE_BUILD_TYPE=Release \
