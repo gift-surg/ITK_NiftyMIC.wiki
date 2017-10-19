@@ -1,12 +1,12 @@
-# Installation of this Extended ITK Package:
+# Installation of this ITK_NiftyMIC Package:
 
 This repository contains numerous additional filters and functions to extend the standard ITK 4.13. The installation of this extended ITK package is a necessary requirement in order to use the [Volumetric MRI Reconstruction Toolkit](https://cmiclab.cs.ucl.ac.uk/mebner/VolumetricReconstruction).
 
 
 In order to install ITK, clone this repository and prepare for an out-of-source build by executing
-* `git clone git@cmiclab.cs.ucl.ac.uk:mebner/ITK.git`
-* `mkdir ITK-build_dev`
-* `cd ITK-build_dev`
+* `git clone git@cmiclab.cs.ucl.ac.uk:GIFT-Surg/ITK_NiftyMIC.git`
+* `mkdir ITK_NiftyMIC-build`
+* `cd ITK_NiftyMIC-build`
 
 Depending on your system configuration the respective variables need to be set for the compilation. Below you will find some further instructions on what to specify.
 
