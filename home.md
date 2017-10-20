@@ -124,10 +124,12 @@ Once this is done, set up a virtual environment with
 * `virtualenv -p /share/apps/python-2.7.11-shared/bin/python2.7 /home/mebner/development/Python_virtualenv`
 
 and add the lines 
-* `export PATH="/home/mebner/development/NiftyReg/NiftyReg-build/install/bin:$PATH"
+* `source /opt/rh/devtoolset-3/enable
+export PATH="/home/mebner/development/NiftyReg/NiftyReg-build/install/bin:$PATH"
 export LD_LIBRARY_PATH="/home/mebner/development/NiftyReg/NiftyReg-build/install/lib:${LD_LIBRARY_PATH}"
 export LD_LIBRARY_PATH="/home/mebner/extern/lib:${LD_LIBRARY_PATH}"
 export CPATH="/home/mebner/extern/include:${CPATH}"
-export VOLUMETRIC_RECONSTRUCTION_DIR="/home/mebner/development/VolumetricReconstruction/"`
+NIFTYMIC_ITK_DIR="/home/mebner/development/ITK/ITK-build_dev"
+NIFTYMIC_Boost_NO_BOOST_CMAKE="ON"`
 
 at the end of `/home/mebner/development/Python_virtualenv/bin/activate`
