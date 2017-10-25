@@ -44,17 +44,14 @@ Once the compilation was successful (which can take about 4 hours -- at least on
 
 ## Linking
 
-* Automatic linking of all Cpp and Python dependencies: 
-  * `make install`
-* Manual Linking:
-  * Prepare installation for NiftyMIC (or others): `export NIFTYMIC_ITK_DIR=absolute-path-to-ITK_NiftyMIC-build`
-  * Link Python libraries: 
-    * Virtualenvironment: 
-      * `cp Wrapping/Generators/Python/WrapITK.pth path-to-venv/lib/python*/site-packages/`
-    * No virtualenvironment: 
-      * `SITEDIR=$(python -m site --user-site)`
-      * `mkdir -p "$SITEDIR"`
-      * `cp Wrapping/Generators/Python/WrapITK.pth $SITEDIR`
+* Prepare installation for NiftyMIC (or others): `export NIFTYMIC_ITK_DIR=absolute-path-to-ITK_NiftyMIC-build`
+* Link Python libraries: 
+  * Virtualenvironment: 
+     * `cp Wrapping/Generators/Python/WrapITK.pth path-to-venv/lib/python*/site-packages/`
+  * No virtualenvironment:
+     * `SITEDIR=$(python -m site --user-site)`
+     * `mkdir -p "$SITEDIR"`
+     * `cp Wrapping/Generators/Python/WrapITK.pth $SITEDIR`
 
 ## Usage
 ITK_NiftyMIC should now be available in Python. Check it by opening Python and run
