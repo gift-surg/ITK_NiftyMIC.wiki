@@ -1,8 +1,8 @@
 # ITK_NiftyMIC:
 
-This repository contains numerous additional filters and functions to extend the standard ITK 4.13. The installation of this extended ITK package is a necessary requirement in order to use the [NiftyMIC][niftymic].
+This repository contains numerous additional filters and functions to extend the standard ITK 4.13. Its installation is a necessary requirement in order to use [NiftyMIC][niftymic].
 
-Compilation was described here was tested for Python 2 and 3 on
+The compilation as described here was tested for Python 2 and 3 on
 * Mac OS X 10.10 and 10.12
 * Ubuntu 14.04 and 16.04
 
