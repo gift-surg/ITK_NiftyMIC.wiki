@@ -67,6 +67,18 @@ ITK_NiftyMIC should now be available in Python. Check it by opening Python and r
 
 In case everything went fine without any error you are ready to go to use ITK_NiftyMIC within Python now.
 
+## Funding
+This work is partially funded by the UCL [Engineering and Physical Sciences Research Council (EPSRC)][epsrc] Centre for Doctoral Training in Medical Imaging (EP/L016478/1), the Innovative Engineering for Health award ([Wellcome Trust][wellcometrust] [WT101957] and [EPSRC][epsrc] [NS/A000027/1]), and supported by researchers at the [National Institute for Health Research][nihr] [University College London Hospitals (UCLH)][uclh] Biomedical Research Centre.
+
+
 [wrapitk]: https://itk.org/Wiki/ITK/WrapITK_Status
 [niftymic]: https://cmiclab.cs.ucl.ac.uk/GIFT-Surg/NiftyMIC
 [giftsurg]: http://www.gift-surg.ac.uk
+[cmic]: http://cmic.cs.ucl.ac.uk
+[guarantors]: https://guarantorsofbrain.org/
+[ucl]: http://www.ucl.ac.uk
+[uclh]: http://www.uclh.nhs.uk
+[epsrc]: http://www.epsrc.ac.uk
+[wellcometrust]: http://www.wellcome.ac.uk
+[mssociety]: https://www.mssociety.org.uk/
+[nihr]: http://www.nihr.ac.uk/research
