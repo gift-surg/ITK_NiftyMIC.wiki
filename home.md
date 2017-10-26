@@ -1,10 +1,13 @@
 # ITK_NiftyMIC:
 
-This repository contains numerous additional filters and functions to extend the standard ITK 4.13. Its installation is a necessary requirement in order to use [NiftyMIC][niftymic].
+This repository contains numerous additional filters and functions to extend the standard [WrapITK][wrapitk] Release 4.13. Its installation is a necessary requirement in order to use [NiftyMIC][niftymic] and other various research-focused toolkits within the [GIFT-Surg][giftsurg] project.
 
-The installation as described here was tested for Python 2 and 3 on
+The installation as described here was tested for **Python 2 and 3** on
 * Mac OS X 10.10 and 10.12
 * Ubuntu 14.04 and 16.04
+
+using
+* CMake 3.6.2, 3.8.1 and 3.9.0
 
 ## Compilation
 
@@ -62,4 +65,6 @@ ITK_NiftyMIC should now be available in Python. Check it by opening Python and r
 
 In case everything went fine without any error you are ready to go to use ITK_NiftyMIC within Python now.
 
+[wrapitk]: https://itk.org/Wiki/ITK/WrapITK_Status
 [niftymic]: https://cmiclab.cs.ucl.ac.uk/GIFT-Surg/NiftyMIC
+[giftsurg]: http://www.gift-surg.ac.uk
