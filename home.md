@@ -2,11 +2,11 @@
 
 This repository contains numerous additional filters and functions to extend the standard ITK 4.13. Its installation is a necessary requirement in order to use [NiftyMIC][niftymic].
 
-The compilation as described here was tested for Python 2 and 3 on
+The installation as described here was tested for Python 2 and 3 on
 * Mac OS X 10.10 and 10.12
 * Ubuntu 14.04 and 16.04
 
-## Installation
+## Compilation
 
 Clone this repository and prepare for an out-of-source build by executing
 * `git clone git@cmiclab.cs.ucl.ac.uk:GIFT-Surg/ITK_NiftyMIC.git`
