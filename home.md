@@ -40,7 +40,7 @@ Then compile ITK_NiftyMIC -- including Python wrapping -- by running
   ../ITK_NiftyMIC/`
 * `make -j8`
 
-Once the compilation was successful (which can take about 4 hours -- at least on my machine), the ITK path file needs to be linked so that Python can access it.
+Once the compilation was successful (which can take a couple of hours), the ITK path file needs to be linked so that Python can access it.
 
 ## Linking
 
