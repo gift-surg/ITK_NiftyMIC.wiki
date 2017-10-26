@@ -47,7 +47,6 @@ Once the compilation was successful (which can take a couple of hours), the ITK 
 
 ## Linking
 
-* Prepare installation for NiftyMIC (or others): `export NIFTYMIC_ITK_DIR=absolute-path-to-ITK_NiftyMIC-build`
 * Link Python libraries: 
   * Virtualenvironment: 
      * `cp Wrapping/Generators/Python/WrapITK.pth path-to-venv/lib/python*/site-packages/`
@@ -55,6 +54,9 @@ Once the compilation was successful (which can take a couple of hours), the ITK 
      * `SITEDIR=$(python -m site --user-site)`
      * `mkdir -p "$SITEDIR"`
      * `cp Wrapping/Generators/Python/WrapITK.pth $SITEDIR`
+
+* If [NiftyMIC][niftymic] is to be installed: 
+  * `export NIFTYMIC_ITK_DIR=absolute-path-to-ITK_NiftyMIC-build`
 
 ## Usage
 ITK_NiftyMIC should now be available in Python. Check it by opening Python and run
