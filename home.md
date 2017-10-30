@@ -19,7 +19,8 @@ Clone this repository and prepare for an out-of-source build by executing
 In case you want to use a Python environment, activate it first before you proceed. Additionally, make sure that `NumPy` is installed (`pip install numpy --upgrade`).
 
 Then compile ITK_NiftyMIC -- including Python wrapping -- by running
-* `cmake \
+```
+cmake \
   -D CMAKE_BUILD_TYPE=Release \
   -D BUILD_TESTING=OFF \
   -D BUILD_EXAMPLES=OFF \
@@ -40,8 +41,11 @@ Then compile ITK_NiftyMIC -- including Python wrapping -- by running
   -D Module_ITKReview=ON \
   -D Module_SmoothingRecursiveYvvGaussianFilter=ON \
   -D Module_BridgeNumPy=ON \
-  ../ITK_NiftyMIC/`
-* `make -j8`
+  ../ITK_NiftyMIC/
+```
+```
+make -j8
+```
 
 Once the compilation was successful (which can take a couple of hours), the ITK path file needs to be linked so that Python can access it.
 
