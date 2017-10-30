@@ -52,9 +52,9 @@ Once the compilation is finished (which can take a couple of hours), the ITK pat
 ## Linking
 
 * Link Python libraries: 
-  * Virtualenvironment: 
+  * Virtual environment is used: 
      * `cp Wrapping/Generators/Python/WrapITK.pth path-to-venv/lib/python*/site-packages/`
-  * No virtualenvironment:
+  * No virtual environment:
      * `SITEDIR=$(python -m site --user-site)`
      * `mkdir -p "$SITEDIR"`
      * `cp Wrapping/Generators/Python/WrapITK.pth $SITEDIR`
