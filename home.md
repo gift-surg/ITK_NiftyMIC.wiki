@@ -47,7 +47,7 @@ cmake \
 make -j8
 ```
 
-Once the compilation was successful (which can take a couple of hours), the ITK path file needs to be linked so that Python can access it.
+Once the compilation is successfully performed (which can take a couple of hours), the ITK path file needs to be linked so that Python can access it.
 
 ## Linking
 
