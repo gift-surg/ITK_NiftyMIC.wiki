@@ -1,6 +1,6 @@
 # ITK_NiftyMIC:
 
-This repository contains numerous additional filters and functions to extend the standard [WrapITK][wrapitk] Release 4.13. Its installation is a necessary requirement in order to use [NiftyMIC][niftymic] and other various research-focused toolkits within the [GIFT-Surg][giftsurg] project.
+This repository contains numerous additional filters and functions to extend the standard [WrapITK][wrapitk] Release 4.13. Its installation is a necessary requirement in order to use [NiftyMIC][niftymic] and related research-focused toolkits within the [GIFT-Surg][giftsurg] project.
 
 The installation as described here was tested for **Python 2 and 3** on
 * Mac OS X 10.10 and 10.12
