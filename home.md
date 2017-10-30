@@ -12,7 +12,7 @@ using
 ## Compilation
 
 Clone this repository and prepare for an out-of-source build by executing
-* `git clone git@cmiclab.cs.ucl.ac.uk:GIFT-Surg/ITK_NiftyMIC.git`
+* `git clone git@github.com:gift-surg/ITK_NiftyMIC.git`
 * `mkdir ITK_NiftyMIC-build`
 * `cd ITK_NiftyMIC-build`
 
@@ -72,7 +72,7 @@ This work is partially funded by the UCL [Engineering and Physical Sciences Rese
 
 
 [wrapitk]: https://itk.org/Wiki/ITK/WrapITK_Status
-[niftymic]: https://cmiclab.cs.ucl.ac.uk/GIFT-Surg/NiftyMIC
+[niftymic]: https://github.com/gift-surg/NiftyMIC
 [giftsurg]: http://www.gift-surg.ac.uk
 [cmic]: http://cmic.cs.ucl.ac.uk
 [guarantors]: https://guarantorsofbrain.org/
