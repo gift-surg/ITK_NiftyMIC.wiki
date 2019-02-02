@@ -11,7 +11,7 @@ using
 ## Compilation
 
 Clone this repository and prepare for an out-of-source build by executing
-* `git clone https://github.com/gift-surg/ITK_NiftyMIC.wiki.git`
+* `git clone https://github.com/gift-surg/ITK_NiftyMIC.git`
 * `mkdir ITK_NiftyMIC-build`
 * `cd ITK_NiftyMIC-build`
 
