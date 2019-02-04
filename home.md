@@ -3,7 +3,7 @@
 This repository contains numerous additional filters and functions to extend the standard [WrapITK][wrapitk] Release 4.13.1. Its installation is a necessary requirement in order to use [NiftyMIC][niftymic] and related research-focused toolkits within the [GIFT-Surg][giftsurg] project.
 
 The installation as described here was tested for **Python 2 and 3** on
-* Ubuntu 16.04
+* Ubuntu 16.04 and 18.04
 
 using
 * CMake 3.11.0 and 3.12.3
