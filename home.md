@@ -80,7 +80,7 @@ ITK_NiftyMIC currently is based on ITK 4.13 code. Given the very active developm
 ### Error: Protocol "https" not supported or disabled in libcurl
 If this error occurs please reinstall `curl` with https functionality as described, e.g., [here](https://askubuntu.com/questions/821186/protocol-https-not-supported-or-disabled-in-libcurl).
 
-Potentially, this can be resolved by installing the following:
+Alternatively, this could potentially be resolved by executing the following (not tested with the mentioned error in front of me; but I would try this first):
 
 `sudo apt install libcurl4 libcurl4-openssl-dev`
 
