@@ -78,7 +78,12 @@ This work is partially funded by the UCL [Engineering and Physical Sciences Rese
 ITK_NiftyMIC currently is based on ITK 4.13 code. Given the very active development of ITK some of the previously used download links during compilation time were outdated. Associated problems should now have been fixed. Plans to upgrade to the current ITK version are made but this might take some more time.
 
 ### Error: Protocol "https" not supported or disabled in libcurl
-If this error occurs please reinstall `curl` with https functionality as described, e.g., [here](https://askubuntu.com/questions/821186/protocol-https-not-supported-or-disabled-in-libcurl)
+If this error occurs please reinstall `curl` with https functionality as described, e.g., [here](https://askubuntu.com/questions/821186/protocol-https-not-supported-or-disabled-in-libcurl).
+
+Potentially, this can be resolved by installing the following:
+
+`sudo apt install libcurl4 libcurl4-openssl-dev`
+
 
 [wrapitk]: https://itk.org/Wiki/ITK/WrapITK_Status
 [niftymic]: https://github.com/gift-surg/NiftyMIC
