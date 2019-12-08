@@ -58,9 +58,6 @@ Once the compilation is finished (which can take a couple of hours), the ITK pat
      * `mkdir -p "$SITEDIR"`
      * `cp Wrapping/Generators/Python/WrapITK.pth $SITEDIR`
 
-* If [NiftyMIC][niftymic] is to be installed: 
-  * `export NIFTYMIC_ITK_DIR=absolute-path-to-ITK_NiftyMIC-build`
-
 ## Usage
 ITK_NiftyMIC should now be available in Python. Check it by opening Python and run
 
