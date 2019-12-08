@@ -50,7 +50,7 @@ Once the compilation is finished (which can take a couple of hours), the ITK pat
 
 ## Linking
 
-* Link Python libraries: 
+Link Python libraries: 
   * Virtual environment is used: 
      * `cp Wrapping/Generators/Python/WrapITK.pth path-to-venv/lib/python*/site-packages/`
   * No virtual environment:
